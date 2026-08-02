@@ -1,0 +1,13 @@
+{
+      "name": "دستیار",
+        "short_name": "دستیار",
+          "description": "دستیار هوشمند فارسی",
+            "start_url": "/",
+              "display": "standalone",
+                "background_color": "#ffffff",
+                  "theme_color": "#2563eb",
+                    "orientation": "portrait",
+                      "lang": "fa",
+                        "dir": "rtl",
+                          "icons": []
+                          }
