@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+      <title>دستیار</title>
+
+        <meta name="theme-color" content="#2563eb" />
+          <link rel="manifest" href="/public/manifest.json" />
+          </head>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/public/service-worker.js")
+              .then(() => console.log("Service Worker Registered"))
+                    .catch((err) => console.error(err));
+                      });
+                      }
+                      </script>
+          <body>
+            <h1>دستیار</h1>
+              <p>اولین نسخه اپلیکیشن PWA</p>
+              </body>
+              </html>
